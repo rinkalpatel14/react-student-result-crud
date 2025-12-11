@@ -1,0 +1,10 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.input-box{
+    border: 1px solid gray;
+    width: 120px;
+}
